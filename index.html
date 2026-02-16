@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Watch Movies & TV Shows</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">STREAMFLIX</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#series">TV Shows</a></li>
+            <li><a href="#movies">Movies</a></li>
+            <li><a href="#new">New & Popular</a></li>
+            <li><a href="#mylist">My List</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section - Featured Movie -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">The Dark Knight</h1>
+            <p class="hero-description">
+                When the menace known as the Joker wreaks havoc on Gotham, 
+                Batman must accept one of the greatest psychological tests 
+                to fight injustice.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-play" onclick="playMovie()">
+                    ▶ Play
+                </button>
+                <button class="btn btn-info" onclick="openModal('The Dark Knight', 'Action, Crime, Drama', '2008', '98% Match')">
+                    ℹ More Info
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Now Section -->
+    <section class="movie-section">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="movie-row" id="trending">
+            <!-- Movies will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Popular on StreamFlix -->
+    <section class="movie-section">
+        <h2 class="section-title">Popular on StreamFlix</h2>
+        <div class="movie-row" id="popular">
+            <!-- Movies will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Action Movies -->
+    <section class="movie-section">
+        <h2 class="section-title">Action Movies</h2>
+        <div class="movie-row" id="action">
+            <!-- Movies will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Comedy Movies -->
+    <section class="movie-section">
+        <h2 class="section-title">Comedy Movies</h2>
+        <div class="movie-row" id="comedy">
+            <!-- Movies will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Horror Movies -->
+    <section class="movie-section">
+        <h2 class="section-title">Horror Movies</h2>
+        <div class="movie-row" id="horror">
+            <!-- Movies will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Top Rated -->
+    <section class="movie-section">
+        <h2 class="section-title">Top Rated</h2>
+        <div class="movie-row movie-row-large" id="topRated">
+            <!-- Movies will be added by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Modal for Movie Details -->
+    <div class="modal" id="movieModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">×</button>
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle"></h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-info">
+                    <span class="match-score" id="modalMatch"></span>
+                    <span id="modalYear"></span>
+                    <span id="modalDuration">2h 32m</span>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-play" onclick="playMovie()">
+                        ▶ Play
+                    </button>
+                    <button class="btn btn-info" style="background-color: rgba(255,255,255,0.1);">
+                        + My List
+                    </button>
+                </div>
+                <p class="modal-description">
+                    An epic tale of heroes and villains in a world where nothing is as it seems. 
+                    Experience breathtaking action and emotional depth in this critically acclaimed masterpiece.
+                </p>
+                <div class="modal-details">
+                    <p><strong>Genre:</strong> <span id="modalGenre"></span></p>
+                    <p><strong>Cast:</strong> <span>Christian Bale, Heath Ledger, Aaron Eckhart</span></p>
+                    <p><strong>Director:</strong> <span>Christopher Nolan</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
